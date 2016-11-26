@@ -26,12 +26,6 @@ Brainstorm of possible game branding/name/directions:
 * you are multiple characters / a hivemind of creatures
 * you are an ephemeral controller object that takes control of beings' minds
 
-Redux is very good at treating whole game states as an object. This could open the world for really interesting things:
-* reverse time when you die
-* "save" a snapshot of the universe and go back to it
-* play things backwards
-* remembering the history of a creature and reverting them back to that history
-
 # Winning
 1. retrieve an item from the bottom and bring it back to the top - overused but acceptable (the current goal)
 2. defeat a boss at the end - overused; emphasis on fighting
