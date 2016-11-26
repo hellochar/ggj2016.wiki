@@ -32,4 +32,13 @@ Brainstorm of possible game branding/name/directions:
 3. survive as long as possible - then you can't really *win* so much as just try to do better
 4. achieve peace amongst the creatures of the dungeon - interesting, but prescribes a goal of "peace" (vs war)
 
-Not particularly happy with any of these goals. Eh honestly it probably doesn't even matter right now lets just stick with (1). The meat of the fun should be in the core gameplay anyways
+Not particularly happy with any of these goals. Eh honestly it probably doesn't even matter right now lets just stick with (1). The meat of the fun should be in the core gameplay anyways.
+
+So - tentative goal is (1).
+
+What are the obstacles? Well, the main obstacle is death. How can you die?
+* hunger
+* enemies that want to kill you
+* traps
+
+The core thing I want users to focus on is all the cool emergent things that happen in the universe.
