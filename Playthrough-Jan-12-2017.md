@@ -19,6 +19,7 @@
         - Give it light shimmering particle effects by default
 - When you pick up an item, an animation should play showing it physically entering into your inventory
 - Hotkeys aren't obvious at all (g to pick up; p to drop; Q to go up a level, E to go down a level)
+- Should clarify what to do with the ring once you get it/see it
 
 Go to the bottom floor with 19% hunger.
 
